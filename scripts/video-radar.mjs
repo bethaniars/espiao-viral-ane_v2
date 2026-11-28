@@ -6,14 +6,68 @@ const ROOT = process.cwd();
 const DATA = path.join(ROOT, "data");
 
 const QUERIES = [
-  { platform: "TikTok", lang: "pt-BR", q: 'site:tiktok.com/@ ("energia solar" OR "instalação solar" OR "integrador solar")' },
-  { platform: "Instagram", lang: "pt-BR", q: 'site:instagram.com/reel/ ("energia solar" OR "instalação fotovoltaica" OR "integrador solar")' },
-  { platform: "TikTok", lang: "en", q: 'site:tiktok.com/@ ("solar panel installation" OR "solar contractor" OR "solar installation")' },
-  { platform: "Instagram", lang: "en", q: 'site:instagram.com/reel/ ("solar panel installation" OR "solar installation")' },
-  { platform: "TikTok", lang: "es", q: 'site:tiktok.com/@ ("instalación solar" OR "paneles solares" OR "instalador solar")' },
-  { platform: "Instagram", lang: "es", q: 'site:instagram.com/reel/ ("instalación solar" OR "paneles solares")' },
-  { platform: "TikTok", lang: "pt-BR", q: 'site:tiktok.com/@ ("inversor solar" OR "obra fotovoltaica" OR "manutenção solar")' },
-  { platform: "Instagram", lang: "pt-BR", q: 'site:instagram.com/reel/ ("bastidores energia solar" OR "obra fotovoltaica" OR "manutenção solar")' }
+const QUERIES = [
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ "integrador solar" ("terceirização" OR "equipe de instalação" OR "mão de obra")'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ "integrador solar" ("terceirização" OR "equipe" OR "instalação")'
+  },
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ ("empresa de energia solar" OR "empresa fotovoltaica") ("equipe terceirizada" OR "instalador solar")'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ ("terceirização de mão de obra" OR "equipe terceirizada") solar'
+  },
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ ("obra fotovoltaica" OR "instalação fotovoltaica") ("montagem" OR "equipe" OR "instalador")'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ ("instalação fotovoltaica" OR "montagem solar") ("obra" OR "equipe")'
+  },
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ ("manutenção de usina solar" OR "manutenção fotovoltaica" OR "vistoria solar")'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ ("manutenção solar" OR "vistoria técnica solar" OR "comissionamento solar")'
+  },
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ ("gestão de obras" OR "gestão de equipe") "energia solar"'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ ("material elétrico" OR "kit de instalação") "energia solar"'
+  },
+  {
+    platform: "TikTok",
+    lang: "pt-BR",
+    q: 'site:tiktok.com/@ ("parceiro instalador" OR "integrador fotovoltaico" OR "empresa integradora")'
+  },
+  {
+    platform: "Instagram",
+    lang: "pt-BR",
+    q: 'site:instagram.com/reel/ ("planejamento de obra" OR "equipe de instalação") fotovoltaica'
+  }
+];
 ];
 
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
