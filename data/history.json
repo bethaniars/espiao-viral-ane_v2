@@ -5,5 +5,13 @@
     "newVideos": 5,
     "resultsChecked": 6,
     "status": "partial"
+  },
+  {
+    "date": "2026-11-28T19:02:53.554Z",
+    "status": "success",
+    "totalVideos": 5,
+    "newVideos": 0,
+    "resultsChecked": 0,
+    "relevantVideos": 0
   }
 ]

@@ -1,15 +1,16 @@
 {
-  "lastRun": "2026-11-28T18:47:33.467Z",
-  "status": "partial",
-  "queries": 8,
-  "queriesFailed": 1,
-  "resultsChecked": 6,
+  "lastRun": "2026-11-28T19:02:53.554Z",
+  "status": "success",
+  "queries": 32,
+  "queriesSuccessful": 32,
+  "queriesFailed": 0,
+  "resultsChecked": 0,
   "totalVideos": 5,
-  "newVideos": 5,
-  "errors": [
-    {
-      "query": "site:instagram.com/reel/ (\"bastidores energia solar\" OR \"obra fotovoltaica\" OR \"manutenção solar\")",
-      "error": "Invalid time value"
-    }
-  ]
+  "newVideos": 0,
+  "instagramVideos": 5,
+  "tiktokVideos": 0,
+  "relevantVideos": 0,
+  "minimumTarget": 10,
+  "targetMet": false,
+  "errors": []
 }
