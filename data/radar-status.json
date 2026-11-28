@@ -1,1 +1,15 @@
-
+{
+  "lastRun": "2026-11-28T18:47:33.467Z",
+  "status": "partial",
+  "queries": 8,
+  "queriesFailed": 1,
+  "resultsChecked": 6,
+  "totalVideos": 5,
+  "newVideos": 5,
+  "errors": [
+    {
+      "query": "site:instagram.com/reel/ (\"bastidores energia solar\" OR \"obra fotovoltaica\" OR \"manutenção solar\")",
+      "error": "Invalid time value"
+    }
+  ]
+}
