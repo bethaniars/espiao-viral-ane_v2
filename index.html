@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d0c"><title>Espião Viral A.N.E.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-icon">◉</span><span><b>ESPIÃO VIRAL</b><small>A.N.E. SUN ENERGY</small></span></a>
+    <div class="nav-label">INTELIGÊNCIA</div>
+    <button class="nav active" data-tab="overview">▦ <span>Visão geral</span></button>
+    <button class="nav" data-tab="videos">▣ <span>Vídeos encontrados</span></button>
+    <button class="nav" data-tab="ideas">✳ <span>Pautas para A.N.E.</span></button>
+    <button class="nav" data-tab="manual">＋ <span>Adicionar referência</span></button>
+    <div class="sidebar-note"><i></i> Radar gratuito<br><small>Busca pública indexada</small></div>
+  </aside>
+  <main class="main">
+    <header class="header">
+      <div><div class="kicker">CONTENT INTELLIGENCE / SOLAR MARKET</div><h1 id="heading">Visão geral</h1></div>
+      <div class="header-actions"><span class="status" id="radar-status">Carregando radar...</span><button class="btn primary" id="run-search">↻ Atualizar dados</button></div>
+    </header>
+
+    <section class="tab show" id="tab-overview">
+      <div class="hero">
+        <div class="hero-copy"><div class="kicker green">RADAR DE OPORTUNIDADES</div><h2>Encontre referências.<br><em>Crie conteúdo que vende.</em></h2>
+          <p>Descoberta automatizada de vídeos públicos indexados sobre energia solar, instalação fotovoltaica e o universo dos integradores.</p>
+          <button class="btn primary" data-jump="videos">Explorar vídeos <span>↗</span></button>
+        </div>
+        <div class="radar"><div class="radar-circle one"></div><div class="radar-circle two"></div><div class="radar-circle three"></div><div class="radar-label">A.N.E</div><div class="sweep"></div></div>
+      </div>
+      <div class="stats">
+        <article class="stat"><span>REFERÊNCIAS ENCONTRADAS</span><b id="count-total">—</b><small>Banco público indexado</small></article>
+        <article class="stat"><span>INSTAGRAM</span><b id="count-ig">—</b><small>URLs identificadas</small></article>
+        <article class="stat"><span>TIKTOK</span><b id="count-tt">—</b><small>URLs identificadas</small></article>
+        <article class="stat"><span>ADICIONADAS NA ÚLTIMA BUSCA</span><b id="count-new">—</b><small>Última execução</small></article>
+      </div>
+      <div class="section-title"><div><div class="kicker">DESCOBERTA AUTOMÁTICA</div><h3>Oportunidades recentes</h3></div><button class="link-btn" data-jump="videos">Ver todas ↗</button></div>
+      <div id="featured" class="cards"><div class="empty">Carregando resultados...</div></div>
+      <div class="disclaimer"><b>Transparência:</b> o radar consulta resultados públicos indexados pelo Bing. Isso não representa acesso direto aos feeds das plataformas. Visualizações, curtidas e compartilhamentos só aparecem quando uma fonte confiável os fornece; não são estimados nem inventados.</div>
+    </section>
+
+    <section class="tab" id="tab-videos">
+      <div class="section-title"><div><div class="kicker green">RESULTADOS DA PESQUISA</div><h2>Vídeos encontrados</h2><p>Referências públicas encontradas em pesquisas sobre energia solar.</p></div></div>
+      <div class="filters">
+        <input id="search-filter" placeholder="Buscar tema, título ou criador...">
+        <select id="platform-filter"><option value="">Todas as plataformas</option><option value="Instagram">Instagram</option><option value="TikTok">TikTok</option></select>
+        <select id="period-filter"><option value="all">Qualquer período</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select>
+      </div>
+      <div id="video-grid" class="cards"></div>
+    </section>
+
+    <section class="tab" id="tab-ideas">
+      <div class="section-title"><div><div class="kicker green">ESTRATÉGIA EDITORIAL</div><h2>Pautas para A.N.E.</h2><p>Ideias comerciais alinhadas aos serviços e diferenciais da empresa.</p></div></div>
+      <div id="ideas-list" class="idea-grid"></div>
+    </section>
+
+    <section class="tab" id="tab-manual">
+      <div class="section-title"><div><div class="kicker green">BIBLIOTECA COMPLEMENTAR</div><h2>Adicionar referência</h2><p>Inclua manualmente um vídeo que você encontrou nas redes.</p></div></div>
+      <form id="manual-form" class="form-panel">
+        <label>Link do vídeo<input id="manual-url" type="url" required placeholder="https://www.instagram.com/reel/..."></label>
+        <div class="form-row"><label>Plataforma<select id="manual-platform"><option>Instagram</option><option>TikTok</option></select></label><label>Perfil<input id="manual-creator" placeholder="@perfil"></label></div>
+        <label>Título ou descrição<input id="manual-title" placeholder="Sobre o que é o vídeo?"></label>
+        <label>Observações<textarea id="manual-notes" rows="3" placeholder="Gancho, formato, oportunidade para A.N.E..."></textarea></label>
+        <button class="btn primary" type="submit">Salvar referência</button>
+      </form>
+      <div class="disclaimer">Referências adicionadas manualmente ficam salvas neste navegador. Para mantê-las em outros dispositivos, use a exportação/importação ou registre-as no repositório.</div>
+    </section>
+    <footer>ESPIÃO VIRAL A.N.E. <span>Pesquisa pública · Sem conexão com contas pessoais</span></footer>
+  </main>
+</div>
+<script src="app.js"></script>
+</body></html>

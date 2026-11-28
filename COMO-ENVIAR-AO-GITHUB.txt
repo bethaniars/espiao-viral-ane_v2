@@ -1,0 +1,21 @@
+# Como enviar este projeto ao GitHub
+
+IMPORTANTE: envie as pastas `scripts`, `data` e `.github` mantendo seus caminhos.
+Não envie todos os arquivos soltos na raiz.
+
+A estrutura correta é:
+
+- `index.html`
+- `app.js`
+- `styles.css`
+- `package.json`
+- `README.md`
+- `scripts/video-radar.mjs`
+- `data/videos.json`
+- `data/history.json`
+- `data/radar-status.json`
+- `.github/workflows/video-radar.yml`
+
+No macOS, use `Command + Shift + .` no seletor de arquivos para mostrar a pasta oculta `.github`.
+
+Se o GitHub não preservar as pastas ao enviar pelo navegador, envie primeiro os arquivos comuns e depois crie os caminhos das pastas pelo próprio GitHub usando **Add file → Create new file**.

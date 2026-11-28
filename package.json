@@ -1,0 +1,9 @@
+{
+  "name": "espiao-viral-ane",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "radar": "node scripts/video-radar.mjs"
+  }
+}
