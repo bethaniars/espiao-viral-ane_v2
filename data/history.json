@@ -277,5 +277,13 @@
     "newVideos": 0,
     "resultsChecked": 0,
     "relevantVideos": 0
+  },
+  {
+    "date": "2027-01-01T18:48:09.282Z",
+    "status": "success",
+    "totalVideos": 5,
+    "newVideos": 0,
+    "resultsChecked": 0,
+    "relevantVideos": 0
   }
 ]
